@@ -27,7 +27,7 @@
 
 ## What you can do
 
-- **Keep TikTok in a compact window.** Turn on **Video only** to hide the feed controls and details, or adjust them individually. The app remembers your window size and position.
+- **Keep TikTok in a compact window.** Turn on **Video only** to hide the feed controls, creator profile picture, follow button, and details, or adjust controls individually. The app remembers your window size and position.
 - **Control playback from another app.** Use the global shortcuts below while TikTok Desktop is running.
 - **Use the system tray.** Left-click the TikTok icon to open the app. Right-click for **Video only**, Settings, window controls, and updates.
 - **Keep the feed visible while changing preferences.** Open the separate Settings window from the tray or press **Ctrl + ,** in TikTok.

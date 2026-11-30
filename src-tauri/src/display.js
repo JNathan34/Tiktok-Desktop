@@ -13,7 +13,9 @@
       html[data-ttdesk-video-only] :is(
         [data-e2e="anchoring-ambient"], [data-e2e="cinema-creator-identity"],
         [data-e2e="cinema-creator-avatar"], [data-e2e="video-author-avatar"],
-        [data-e2e="cinema-video-info-follow"]
+        [data-e2e="cinema-video-info-follow"], [data-e2e="feed-follow"],
+        [data-e2e="recommend-list-item-container"] [class*="--SectionActionBarContainer"],
+        [data-e2e="recommend-list-item-container"] [class*="--DivAvatarActionItemContainer"]
       ),
       html[data-ttdesk-video-only] :is(
         [data-e2e="feed-video"], [data-e2e="recommend-list-item-container"], [data-e2e="anchoring-chrome-host"]
